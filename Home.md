@@ -1,1 +1,1 @@
-Welcome to the phantomhaze-extensions wiki!
+# Welcome to the phantomhaze-extensions Wiki
